@@ -29,12 +29,9 @@ character of whitespace:
   "(" <expr> ")"
   | <ident>
   | <literal>
-  | "::" <ident> <binding>
   | <expr> <expr>
-
-<binding> ::=
-  "=" <expr> ";" <expr>
-  | "->" <expr>
+  | <ident> "=" <binding> ";" <expr>
+  | <ident> "->" <expr>
 ```
 
 An entire query is simply a single `<expr>` which is evaluated. An `<ident>` is any

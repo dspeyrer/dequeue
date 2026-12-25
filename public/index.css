@@ -1,0 +1,62 @@
+:root {
+	color-scheme: light dark;
+
+	color: var(--fg);
+	background: var(--bg);
+
+	--fg: #000;
+	--fg-dark: #888;
+	--bg: #eee;
+	--border: #ccc;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--fg: #fff;
+		--fg-dark: #777;
+		--bg: #000;
+		--border: #333;
+	}
+}
+
+* {
+	font-family: monospace;
+	font-size: 12px;
+	font-variant-ligatures: none;
+}
+
+html, body {
+	height: 100%;
+}
+
+body {
+	margin: 0;
+	display: flex;
+}
+
+body > * {
+	width: 50%;
+}
+
+textarea {
+	outline: none;
+	resize: none;
+	background: none;
+	border-width: 0 1px 0 0;
+	border-style: solid;
+	border-color: var(--border);
+	white-space: nowrap;
+	tab-size: 4;
+}
+
+output {
+    white-space: pre;
+    overflow: scroll;
+}
+
+button {
+	background: none;
+	padding: 5px;
+	cursor: pointer;
+	border: 1px solid var(--border);
+}
